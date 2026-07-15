@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ERP Foundation Suite™ — Executive Product Profile v2.0</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --bg:#F6F8FB; --panel:#FFFFFF; --ink:#0E2136; --muted:#6E7F92;
+      --accent:#12213D; --gold:#B8863B; --line:#E6EBF0;
+      --display:'Space Grotesk',sans-serif;
+    }
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{background:var(--bg);color:var(--ink);line-height:1.75;font-family:Arial,sans-serif}
+
+    .band{width:100%;background:linear-gradient(160deg,#091423 0%, #16324a 100%);color:#fff}
+    .wrap{max-width:1180px;margin:0 auto;padding:48px}
+
+    /* Header */
+    .header{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:28px 0}
+    .brand{display:flex;align-items:center;gap:16px}
+    .logo{width:72px;height:72px;background:rgba(255,255,255,0.06);border-radius:12px;display:flex;align-items:center;justify-content:center;font-weight:700;font-family:var(--display);color:var(--gold)}
+    .brand-text h1{font-family:var(--display);font-size:22px;margin-bottom:2px}
+    .brand-text p{font-size:13px;color:#d7dbe3;margin:0}
+    .header-cta{display:flex;gap:10px}
+    .header-cta a{padding:10px 16px;border-radius:8px;text-decoration:none;font-weight:600;font-size:14px}
+    .btn-demo{background:#B8863B;color:#091423}
+    .btn-contact{background:rgba(255,255,255,0.08);color:#fff;border:1px solid rgba(255,255,255,0.06)}
+
+    /* Cover */
+    .cover{text-align:center;padding:48px;border-radius:12px;margin-top:8px}
+    .cover .small{letter-spacing:.35em;color:var(--gold);font-size:12px;margin-bottom:12px}
+    .cover h1{font-family:var(--display);font-size:44px;margin-bottom:6px}
+    .cover h2{font-weight:400;font-size:20px;color:#d7dbe3;margin-bottom:12px}
+    .cover p{max-width:820px;margin:0 auto;color:#d2d8e2;font-size:17px}
+    .version{margin-top:18px;font-size:12px;color:#c7d0db;letter-spacing:.18em;font-weight:600}
+
+    /* Sections */
+    section{background:var(--panel);border-radius:10px;padding:34px;margin-top:28px;border:1px solid var(--line)}
+    .eyebrow{color:var(--gold);font-weight:700;font-size:12px;letter-spacing:.18em;margin-bottom:10px;text-transform:uppercase}
+    .title{font-family:var(--display);font-size:28px;color:var(--accent);margin-bottom:10px}
+    .subtitle{color:var(--muted);margin-bottom:18px;font-size:15px}
+    p{margin-bottom:14px;color:var(--ink);font-size:15px;text-align:justify}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:18px}
+    .box{background:#fff;border-radius:10px;padding:18px;border:1px solid var(--line)}
+    .box h3{font-size:18px;color:var(--accent);margin-bottom:8px}
+    .stat{font-size:40px;color:var(--gold);font-weight:700;margin-bottom:6px}
+    table{width:100%;border-collapse:collapse;margin-top:12px}
+    th, td{padding:12px;text-align:left;border-bottom:1px solid var(--line);font-size:14px}
+    th{background:var(--accent);color:#fff;font-weight:600;text-align:left}
+    .card{padding:18px;border-radius:10px;background:#fff;border:1px solid var(--line);margin-top:18px}
+
+     /* Footer improvements */
+    .footer-inner {
+  display:flex;
+  justify-content:space-between; /* أو space-evenly لو عايز توزيع متساوي */
+  align-items:center;
+  flex-wrap:wrap;
+  width:100%;        /* غطّي الشاشة كلها */
+  margin:0;          /* شيل auto */
+  padding:28px 48px;
+}
+
+
+    .footer-left{max-width:60%}
+    .footer-left h2{font-family:var(--display);margin-bottom:6px}
+    .footer-left p{color:#d4d9e1;margin:0}
+
+    .footer-cta{
+      display:flex;
+      gap:12px;
+      align-items:center;
+    }
+
+    .footer-cta a{
+      padding:10px 14px;border-radius:8px;text-decoration:none;font-weight:600;color:#fff;background:#B8863B
+    }
+
+    /* Responsive */
+    @media(max-width:900px){
+      .header{flex-direction:column;align-items:center;text-align:center}
+      .brand-text{text-align:center}
+      .footer-inner{flex-direction:column;align-items:center;text-align:center}
+      .footer-left{max-width:100%}
+    }
+
+    @media print{
+      .band{background:#fff}
+      .cta, .header-cta a, .footer-cta a{display:none}
+    }
+
+    a:focus{outline:3px solid rgba(255,255,255,.08);border-radius:6px}
+  </style>
+</head>
+<body>
+
+  <!-- HEADER band -->
+  <div class="band">
+    <div class="wrap">
+      <header class="header">
+        <div class="brand">
+          <div class="logo">EFS</div>
+          <div class="brand-text">
+            <h1>ERP Foundation Suite™</h1>
+            <p>PRE-IMPLEMENTATION DATA CERTIFICATION PLATFORM</p>
+          </div>
+        </div>
+        <div class="header-cta">
+          <a class="btn-demo" href="mailto:romanyfayek9@gmail.com">Schedule a demo</a>
+          <a class="btn-contact" href="https://https://romanyfayek9-sudo.github.io/erp-demo-suite/" target="_blank">GitHub</a>
+        </div>
+      </header>
+
+      <div class="cover">
+        <div class="small">PRE-IMPLEMENTATION DATA CERTIFICATION PLATFORM</div>
+        <h1>ERP Foundation Suite™</h1>
+        <h2>Executive Product Profile</h2>
+        <p>Build Trust Before Go-Live</p>
+        <div class="version">VERSION 2.0 • JULY 2026</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MAIN CONTENT -->
+  <div class="wrap">
+
+  <!-- SECTION 01 -->
+  <section>
+    <div class="wrap">
+      <div class="eyebrow">SECTION 01</div>
+      <h2 class="title">Executive Summary</h2>
+      <p class="subtitle">A Foundation Platform That Builds Trust Before ERP Go-Live</p>
+      <p>Most ERP implementation failures are not caused by ERP software. They are caused by poor master data, inaccurate opening balances, duplicate products, inconsistent warehouse structures, and the absence of a governed data certification process.</p>
+      <p>ERP Foundation Suite (EFS) is an independent pre-implementation platform designed to solve this problem before the ERP system receives a single record. Rather than cleaning spreadsheets manually, EFS establishes a controlled certification workflow where every inventory item is surveyed, matched, validated, reviewed, priced, approved and finally exported through an auditable migration package.</p>
+      <p>The platform is completely ERP-independent and can prepare trusted data for SAP, Oracle, Microsoft Dynamics, Odoo, ERPNext, InvoFlow or any custom ERP solution.</p>
+
+      <div class="grid">
+        <div class="box"><div class="stat">22</div><h3>Interactive Screens</h3><p>Marketing pages, operational workflow, platform administration and management tools.</p></div>
+        <div class="box"><div class="stat">9</div><h3>Certification Stages</h3><p>Every record follows one governed workflow from warehouse survey until certified export.</p></div>
+        <div class="box"><div class="stat">13</div><h3>Governed Data Stores</h3><p>Structured Google Sheets working together as a secure enterprise data foundation.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 02 -->
+  <section>
+    <div class="wrap">
+      <div class="eyebrow">SECTION 02</div>
+      <h2 class="title">The Global ERP Challenge</h2>
+      <p class="subtitle">Organizations rarely fail because of ERP technology. They fail because they migrate unreliable data.</p>
+      <p>Before every ERP implementation there is usually a period of chaos. Multiple spreadsheets... Different warehouse layouts... Duplicate item numbers... Unknown opening balances... No approval history... No ownership of master data.</p>
+      <p>Consultants spend weeks cleaning files, while business users struggle to identify which version is actually correct. The ERP project starts with uncertainty instead of confidence.</p>
+
+      <div class="card">
+        <h3>Typical Problems Found Before Go-Live</h3>
+        <table>
+          <tr><th>Challenge</th><th>Business Impact</th></tr>
+          <tr><td>Duplicate SKUs</td><td>Different item codes represent exactly the same physical product.</td></tr>
+          <tr><td>Opening Balances</td><td>Financial values cannot be traced back to physical inventory.</td></tr>
+          <tr><td>Spreadsheet Dependency</td><td>Critical information exists only inside individual Excel files.</td></tr>
+          <tr><td>Warehouse Structure</td><td>Physical locations don't match digital locations.</td></tr>
+          <tr><td>No Audit Trail</td><td>Nobody knows who approved the final data.</td></tr>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 03 -->
+  <section>
+    <div class="wrap">
+      <div class="eyebrow">SECTION 03</div>
+      <h2 class="title">Why ERP Projects Fail</h2>
+      <p class="subtitle">The software is rarely the problem. The foundation usually is.</p>
+      <p>Industry experience consistently shows that organizations underestimate the effort required to prepare trusted data. Instead of governing master data first, they begin configuring ERP modules immediately. As a result, the ERP becomes a faster way to process incorrect information.</p>
+
+      <div class="grid">
+        <div class="box"><h3>Duplicate Master Data</h3><p>Products appear under multiple names, codes and descriptions. Inventory becomes impossible to reconcile accurately.</p></div>
+        <div class="box"><h3>No Validation Layer</h3><p>Raw survey information reaches ERP without systematic validation, allowing incorrect records to become official balances.</p></div>
+        <div class="box"><h3>Missing Governance</h3><p>Without approvals, audit logs and ownership, business users lose confidence in the migration process.</p></div>
+        <div class="box"><h3>Costing Uncertainty</h3><p>Finance receives inventory without an approved valuation policy, creating accounting risks before Go-Live.</p></div>
+      </div>
+
+      <div class="card"><h3>The EFS Philosophy</h3><p style="font-size:22px;text-align:center;font-weight:600;color:#12213D;">Don't migrate your problems. Certify them first.</p></div>
+    </div>
+  </section>
+
+  <!-- SECTION 04 -->
+  <section>
+    <div class="wrap">
+      <div class="eyebrow">SECTION 04</div>
+      <h2 class="title">The ERP Foundation Methodology</h2>
+      <p class="subtitle">A governed nine-stage certification pipeline that transforms physical warehouse reality into trusted ERP-ready data.</p>
+      <p>Unlike traditional ERP projects, ERP Foundation Suite does not allow data to move directly from spreadsheets into the ERP. Every inventory record must successfully pass through nine controlled stages before becoming part of the certified opening balances. Each stage is independently auditable, permission-controlled, and validated on the server.</p>
+
+      <div class="card">
+        <h3 style="margin-bottom:25px;">The Nine Certification Stages</h3>
+        <table>
+          <tr><th width="70">Stage</th><th width="220">Process</th><th>Business Purpose</th></tr>
+          <tr><td>01</td><td><strong>Survey</strong></td><td>Capture physical inventory exactly as found inside the warehouse. No assumptions. No automatic corrections. Only physical reality.</td></tr>
+          <tr><td>02</td><td><strong>AI Matching</strong></td><td>The AI Matching Engine compares every raw description against the Enterprise SKU Catalog, calculates confidence scores, and proposes the most probable SKU.</td></tr>
+          <tr><td>03</td><td><strong>Supervisor Review</strong></td><td>Every low-confidence match is reviewed by an authorized supervisor, who may approve, correct, or reject the proposed SKU.</td></tr>
+          <tr><td>04</td><td><strong>SKU Catalog Governance</strong></td><td>Maintain one trusted source of master data, including searchable SKUs, categories, units, status, and lifecycle management.</td></tr>
+          <tr><td>05</td><td><strong>Validation Center</strong></td><td>Automatically detect duplicate SKUs, mixed warehouse locations, missing information, and unresolved records before migration.</td></tr>
+          <tr><td>06</td><td><strong>Cost Assignment</strong></td><td>Finance determines how opening inventory will be valued using approved costing policies.</td></tr>
+          <tr><td>07</td><td><strong>Migration Batch</strong></td><td>Freeze all approved records into an immutable snapshot that can never change after certification.</td></tr>
+          <tr><td>08</td><td><strong>Finance Approval</strong></td><td>Finance performs the final business approval before posting opening balances.</td></tr>
+          <tr><td>09</td><td><strong>Certified Export</strong></td><td>Generate an ERP-ready package for SAP, Oracle, Dynamics, Odoo, ERPNext, InvoFlow, or any custom ERP.</td></tr>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 05 -->
+  <section>
+    <div class="wrap">
+      <div class="eyebrow">SECTION 05</div>
+      <h2 class="title">Inside The Certification Workflow</h2>
+      <p class="subtitle">Every stage exists to remove uncertainty before Go-Live.</p>
+
+      <div class="grid">
+        <div class="box"><h3>📦 Survey</h3><p>Warehouse operators capture products exactly as they physically exist. The system intentionally accepts raw descriptions without modification, ensuring that no information is lost during the first stage.</p></div>
+        <div class="box"><h3>🤖 AI Matching</h3><p>The AI Matching Engine searches the Enterprise SKU Catalog using keyword similarity, token comparison, and confidence scoring. Instead of deciding automatically, it recommends the best SKU candidate.</p></div>
+        <div class="box"><h3>👨‍💼 Supervisor Review</h3><p>Human expertise remains mandatory. Supervisors validate AI suggestions, approve correct matches, correct incorrect ones, or create new products when necessary.</p></div>
+        <div class="box"><h3>📚 SKU Catalog</h3><p>Every approved product becomes part of the governed enterprise catalog. The catalog is searchable, version-controlled, supports import/export, and Active/Inactive lifecycle management.</p></div>
+        <div class="box"><h3>✔ Validation Center</h3><p>Validation rules guarantee data integrity. Examples include: Duplicate SKUs, Mixed Locations, Low Confidence, Missing Cost, Incomplete Master Data.</p></div>
+        <div class="box"><h3>💰 Cost Assignment</h3><p>Finance selects the official valuation method. Supported policies include: Opening Cost, Last Purchase Cost, Weighted Average Cost, Manual Approved Cost. Only Finance may determine the opening inventory valuation.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 06 -->
+  <section>
+    <div class="wrap">
+      <div class="eyebrow">SECTION 06</div>
+      <h2 class="title">Immutable Migration Batch</h2>
+      <p class="subtitle">The final certification gate before ERP integration.</p>
+      <p>When all validation issues have been resolved and Finance approves the inventory valuation, ERP Foundation Suite creates a Migration Batch. Unlike spreadsheets, a Migration Batch never reads live data again. Instead, it stores a permanent snapshot of every approved record. This guarantees that the numbers approved today are exactly the numbers exported tomorrow.</p>
+
+      <div class="card">
+        <h3>Migration Batch Lifecycle</h3>
+        <table>
+          <tr><th>Status</th><th>Description</th></tr>
+          <tr><td>Draft</td><td>Records are still being collected.</td></tr>
+          <tr><td>Ready</td><td>Validation completed successfully.</td></tr>
+          <tr><td>Approved</td><td>Finance signs off on the batch.</td></tr>
+          <tr><td>Posted</td><td>Opening balances exported successfully. Batch becomes permanently read-only.</td></tr>
+        </table>
+      </div>
+      <p>This immutable architecture provides full traceability, regulatory compliance, and confidence during ERP Go-Live.</p>
+    </div>
+  </section>
+
+  <!-- SECTION 07 -->
+  <section>
+    <div class="wrap">
+      <div class="eyebrow">SECTION 07</div>
+      <h2 class="title">Platform Architecture</h2>
+      <p class="subtitle">Designed around one principle: <b>One Dispatcher. One Truth. Zero Direct Database Access.</b></p>
+      <p>ERP Foundation Suite is implemented entirely on Google Apps Script and Google Sheets using a secure server-centric architecture. The browser never communicates with the data source directly. Every operation passes through a single execution pipeline where permissions, validation and business rules are enforced before any information is written.</p>
+
+      <div class="card">
+        <h3>Enterprise Architecture</h3>
+        <table>
+          <tr><th width="220">Layer</th><th>Description</th></tr>
+          <tr><td>Presentation Layer</td><td>22 responsive HTML interfaces with bilingual support (English / Arabic), RTL layout and dynamic navigation.</td></tr>
+          <tr><td>Bridge Layer</td><td>A lightweight asynchronous bridge wraps google.script.run and exposes a unified EFS API to every page.</td></tr>
+          <tr><td>Application Layer</td><td>A single dispatcher (_dispatchAction) owns every business transaction. No duplicated logic. No client-side business rules.</td></tr>
+          <tr><td>Security Layer</td><td>Role-Based Access Control (RBAC), server-side validation, audit logging and permission enforcement.</td></tr>
+          <tr><td>Data Layer</td><td>Governed Google Sheets acting as structured enterprise data stores.</td></tr>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 08 -->
+  <section>
+    <div class="wrap">
+      <div class="eyebrow">SECTION 08</div>
+      <h2 class="title">Security & Governance</h2>
+      <p class="subtitle">Enterprise security begins before the first line of business logic executes.</p>
+
+      <div class="grid">
+        <div class="box"><h3>Role-Based Access Control</h3><p>Every action passes through <b>requirePermission()</b> before execution. Permissions are enforced on the server, not in the browser.</p></div>
+        <div class="box"><h3>Server-side Validation</h3><p>Incoming payloads are validated for required fields, data types, ranges, allowed values and business rules. Invalid requests never reach the database.</p></div>
+        <div class="box"><h3>Audit Trail</h3><p>Every write operation records: User, Timestamp, Action, Affected Entity, Previous Value, New Value, Result. The audit history is immutable.</p></div>
+        <div class="box"><h3>Fail Safe Defaults</h3><p>Unknown users become <b>Viewer</b>. Unknown actions are rejected. Nothing executes without authorization.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 09 -->
+  <section>
+    <div class="wrap">
+      <div class="eyebrow">SECTION 09</div>
+      <h2 class="title">Enterprise Engines</h2>
+      <p class="subtitle">Each engine owns one business responsibility. Together they create a complete ERP readiness platform.</p>
+
+      <table>
+        <tr><th>Engine</th><th>Business Responsibility</th></tr>
+        <tr><td>AI Matching Engine</td><td>Matches warehouse descriptions against the Enterprise SKU Catalog and produces ranked suggestions with confidence scoring.</td></tr>
+        <tr><td>Validation Engine</td><td>Detects duplicate SKUs, mixed locations, missing costs, unresolved records and inconsistent master data.</td></tr>
+        <tr><td>Supervisor Engine</td><td>Routes uncertain records to human approval, ensuring business accountability.</td></tr>
+        <tr><td>Finance Pricing Engine</td><td>Controls opening inventory valuation using approved costing policies.</td></tr>
+        <tr><td>Migration Engine</td><td>Builds immutable migration batches ready for ERP import.</td></tr>
+        <tr><td>Mapping Engine</td><td>Transforms certified data into the target ERP schema without modifying source data.</td></tr>
+        <tr><td>Backup Engine</td><td>Creates scheduled and on-demand system backups, ensuring recoverability.</td></tr>
+      </table>
+    </div>
+  </section>
+
+  <!-- SECTION 10 -->
+  <section>
+    <div class="wrap">
+      <div class="eyebrow">SECTION 10</div>
+      <h2 class="title">Supported ERP Ecosystem</h2>
+      <p class="subtitle">ERP Foundation Suite is ERP-independent. The certification methodology remains identical, regardless of the target platform.</p>
+
+      <div class="grid">
+        <div class="box"><h3>Enterprise ERP</h3><ul><li>SAP S/4HANA</li><li>Oracle ERP Cloud</li><li>Microsoft Dynamics 365</li></ul></div>
+        <div class="box"><h3>Open Source ERP</h3><ul><li>ERPNext</li><li>Odoo</li><li>InvoFlow Enterprise</li></ul></div>
+        <div class="box"><h3>Integration</h3><ul><li>REST APIs</li><li>JSON Export</li><li>CSV Export</li><li>Connector Mapping</li><li>Custom ERP APIs</li></ul></div>
+      </div>
+
+      <div class="card"><h3>Architecture Principle</h3><p style="font-size:22px;text-align:center;font-weight:600;">One Certified Dataset. Multiple ERP Targets. Zero Vendor Lock-In.</p></div>
+    </div>
+  </section>
+
+  <!-- SECTION 11 -->
+  <section>
+    <div class="wrap">
+      <div class="eyebrow">SECTION 11</div>
+      <h2 class="title">Business Value</h2>
+      <p class="subtitle">Quantifiable outcomes that matter to executives and finance.</p>
+
+      <div class="grid">
+        <div class="box"><h3>Reduce Go-Live Risk</h3><p>EFS eliminates data-related surprises at cutover by certifying every record before migration. This reduces post-go-live remediation costs and shortens stabilization windows.</p></div>
+        <div class="box"><h3>Lower Implementation Cost</h3><p>By shifting effort from reactive data-cleaning to a governed pre-certification process, consulting hours and rework are significantly reduced, accelerating time-to-value.</p></div>
+        <div class="box"><h3>Auditability & Compliance</h3><p>Immutable migration batches and full audit trails provide evidence for internal controls, external audits, and regulatory reporting.</p></div>
+        <div class="box"><h3>Executive Confidence</h3><p>Clear dashboards, approval workflows and finance sign-off deliver board-level assurance that opening balances are accurate and defensible.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 12 -->
+  <section>
+    <div class="wrap">
+      <div class="eyebrow">SECTION 12</div>
+      <h2 class="title">Competitive Positioning</h2>
+      <p class="subtitle">Where EFS sits in the market and why it wins.</p>
+
+      <div class="card">
+        <h3>Positioning Summary</h3>
+        <p>EFS is a vendor-agnostic pre-certification platform positioned between spreadsheet-heavy migrations and ERP vendor migration tools. Unlike one-off cleansing projects, EFS provides a governed, auditable pipeline that becomes an enterprise asset.</p>
+
+        <table>
+          <tr><th>Competitor</th><th>How EFS Differs</th></tr>
+          <tr><td>Manual Consulting Cleanup</td><td>Repeatable, auditable workflow vs. one-time fixes; reduces long-term cost.</td></tr>
+          <tr><td>ERP Vendor Migration Tools</td><td>Vendor-neutral; prepares certified data for any ERP target rather than being tied to a single vendor.</td></tr>
+          <tr><td>Data Quality Point Tools</td><td>Focuses on certification and governance across the entire migration lifecycle, not just profiling or matching.</td></tr>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 13 -->
+  <section>
+    <div class="wrap">
+      <div class="eyebrow">SECTION 13</div>
+      <h2 class="title">Product Roadmap</h2>
+      <p class="subtitle">Planned capabilities to extend value and enterprise adoption.</p>
+
+      <div class="card">
+        <table>
+          <tr><th>Timeline</th><th>Planned Deliverable</th><th>Business Impact</th></tr>
+          <tr><td>Q4 2026</td><td>Power BI / Tableau connectors</td><td>Executive dashboards for certification KPIs and audit reporting.</td></tr>
+          <tr><td>Q1 2027</td><td>AI Costing Advisor</td><td>Automated costing recommendations to speed finance approvals.</td></tr>
+          <tr><td>Q2 2027</td><td>Blockchain-backed batch immutability</td><td>Enhanced tamper-evidence for regulated industries.</td></tr>
+          <tr><td>Q3 2027</td><td>Industry templates</td><td>Pre-built workflows for manufacturing, retail, and logistics to accelerate deployments.</td></tr>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 14 -->
+  <section>
+    <div class="wrap">
+      <div class="eyebrow">SECTION 14</div>
+      <h2 class="title">About the Author</h2>
+      <p class="subtitle">Credentials and background that establish domain authority.</p>
+
+      <div class="card">
+        <h3>Romany Fayek Ashman</h3>
+        <p>Operations & Supply Chain Professional with 15+ years of experience in warehouse operations, ERP implementations and data governance. Founder and principal architect behind multiple ERP integration projects and pre-certification methodologies.</p>
+        <p>Romany combines hands-on implementation experience with product design, focusing on practical, auditable solutions that reduce risk and accelerate digital transformation.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 15 -->
+  <section>
+    <div class="wrap">
+      <div class="eyebrow">SECTION 15</div>
+      <h2 class="title">Contact Information</h2>
+      <p class="subtitle">How to reach the team for demos, pilots and enterprise engagements.</p>
+
+      <div class="card">
+        <p><strong>Email</strong>: <a href="mailto:romanyfayek9@gmail.com">romanyfayek9@gmail.com</a></p>
+        <p><strong>LinkedIn</strong>: <a href="https://www.linkedin.com/in/romany-fayek-9a82319a" target="_blank" rel="noopener">linkedin.com/in/romanyfayek</a></p>
+        <p><strong>GitHub</strong>: <a href="https://romanyfayek9-sudo.github.io/erp-demo-suite/" target="_blank" rel="noopener">github.com/romanyfayek9-sudo</a></p>
+        <p><strong>Phone</strong>: <a href="tel:+201201230707">+20 120 123 0707</a></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FINAL / CLOSING -->
+  <section>
+    <div class="wrap">
+      <div class="eyebrow">FINAL</div>
+      <h2 class="title">Final Enterprise Closing Page</h2>
+      <p class="subtitle">A concise executive closing statement and call to action.</p>
+
+      <div class="card">
+        <p style="font-size:18px;line-height:1.6;">
+          ERP Foundation Suite™ is not merely a migration tool; it is a governance-first methodology that transforms uncertain, spreadsheet-driven projects into auditable, finance-approved migrations. One Certified Dataset ensures consistent outcomes across multiple ERP targets while eliminating vendor lock-in and reducing go-live risk.
+        </p>
+
+        <div style="margin-top:22px;text-align:center;">
+          <p style="font-weight:700;font-size:20px;color:#12213D;">
+            One Certified Dataset. Multiple ERP Targets. Zero Vendor Lock-In.
+          </p>
+        </div>
+
+        <div class="cta-row" style="margin-top:18px;display:flex;gap:12px;justify-content:center;">
+          <a class="btn-demo" href="mailto:romanyfayek9@gmail.com">Schedule a demo</a>
+          <a class="btn-contact" href="#">Request a pilot</a>
+          <a class="btn-contact" href="#">Enterprise licensing</a>
+        </div>
+
+        <p class="footer-small" style="margin-top:14px;text-align:center;">
+          For enterprise enquiries, contact the author at 
+          <a href="mailto:romanyfayek9@gmail.com">romanyfayek9@gmail.com</a>
+        </p>
+      </div>
+    </div>
+  </section>
+
+<!-- FOOTER band -->
+<div class="band" style="width:100%;background:linear-gradient(160deg,#091423 0%, #16324a 100%);color:#fff;">
+  <div class="footer-inner" 
+       style="display:flex;justify-content:space-between;align-items:center;
+              flex-wrap:wrap;max-width:1180px;margin:0 auto;padding:28px 48px;">
+    
+    <!-- Left side -->
+    <div class="footer-left" style="flex:1;min-width:250px;">
+      <h2 style="font-family:'Space Grotesk',sans-serif;margin-bottom:6px;">
+        ERP Foundation Suite™
+      </h2>
+      <p style="color:#d4d9e1;margin:0;">
+        Build trust before Go-Live. Certify your data, protect your project, 
+        and deliver predictable ERP outcomes.
+      </p>
+    </div>
+    
+    <!-- Right side -->
+    <div class="footer-cta" style="display:flex;gap:12px;flex-shrink:0;">
+      <a href="mailto:romanyfayek9@gmail.com" 
+         style="padding:10px 14px;border-radius:8px;text-decoration:none;
+                font-weight:600;color:#fff;background:#B8863B;">Contact</a>
+      <a href="https://www.linkedin.com/in/romany-fayek-9a82319a" target="_blank" rel="noopener"
+         style="padding:10px 14px;border-radius:8px;text-decoration:none;
+                font-weight:600;color:#fff;background:#B8863B;">LinkedIn</a>
+    </div>
+  </div>
+  
+  <!-- Bottom line -->
+  <div class="footer-copy" 
+       style="text-align:center;color:#d4d9e1;padding:12px;">
+    © 2026 ERP Foundation Suite. All rights reserved.
+  </div>
+</div>
+
+
+</body>
+</html>
